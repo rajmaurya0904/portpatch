@@ -2,7 +2,7 @@
 
 **Instantly detect which process is squatting on a local dev port and safely terminate or reassign it with a single interactive prompt.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Every developer knows the frustration: you start your server, hit a "port already in use" error, and waste minutes hunting down the ghost process—often a stale dev server from yesterday—before you can get back to coding. Portpatch eliminates that friction by instantly identifying the culprit on any local dev port and letting you kill or reassign it with one keystroke.
 
 ## Example
 
